@@ -1,0 +1,41 @@
+# Source files (only ship dist/)
+src/
+*.ts
+!*.d.ts
+tsconfig.json
+tsup.config.ts
+
+# Tests
+**/__tests__/
+**/*.test.ts
+**/*.spec.ts
+*.test.js
+*.spec.js
+
+# Development files
+.git/
+.github/
+.vscode/
+.DS_Store
+node_modules/
+
+# Documentation that's not needed in package
+PUBLISHING.md
+null0.rb
+
+# Build artifacts
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Markdown files except README
+*.md
+!README.md
+!LICENSE

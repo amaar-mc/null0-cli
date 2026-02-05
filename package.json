@@ -1,0 +1,71 @@
+{
+  "name": "null0",
+  "version": "0.1.0",
+  "description": "Your AI clone - personal context for AI agents",
+  "type": "module",
+  "bin": {
+    "null0": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "prepublishOnly": "npm run build",
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "ai",
+    "cli",
+    "context",
+    "assistant",
+    "ai-assistant",
+    "context-management",
+    "memory",
+    "personalization",
+    "chatbot",
+    "coding-assistant",
+    "developer-tools",
+    "automation",
+    "tui",
+    "terminal",
+    "mcp"
+  ],
+  "author": "null0 contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/null0-ai/null0-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/null0-ai/null0-cli/issues"
+  },
+  "homepage": "https://github.com/null0-ai/null0-cli#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.72.1",
+    "@modelcontextprotocol/sdk": "^1.25.3",
+    "cli-markdown": "^3.5.1",
+    "clipboardy": "^5.1.0",
+    "commander": "^14.0.3",
+    "figlet": "^1.10.0",
+    "ink": "^6.6.0",
+    "ink-select-input": "^6.2.0",
+    "ink-spinner": "^5.0.0",
+    "ink-text-input": "^6.0.0",
+    "keytar": "^7.9.0",
+    "node-notifier": "^10.0.1",
+    "open": "^11.0.0",
+    "react": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.1.0",
+    "@types/react": "^19.2.10",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}

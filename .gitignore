@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.log
+.env
+.DS_Store
+
+# Internal planning/status docs (not for open source)
+AGENTS.md
+CLAUDE.md
+AI_OPTIMIZATION_STATUS.md
+COMPLETION_CHECKLIST.md
+COMPLETION_STATUS.md
+FIXES_APPLIED.md
+IMPLEMENTATION_PLAN.md
+MINDMAP_PLAN.md
+NULL0_PRD.md
+OAUTH_GEMINI_STATUS.md
+PRODUCTION_READY.md
+RALPH_*.md
+SECURITY_AUDIT.md
+TEST_REPORT.md
+docs/plans/
+src/auth/oauth-improvements.md
